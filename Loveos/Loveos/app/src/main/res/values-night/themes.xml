@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme for Material 3 -->
+    <style name="Theme.Loveos" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- LoveOS brand colors for dark theme -->
+        <item name="colorPrimary">@color/loveos_primary_dark</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/loveos_secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/loveos_accent</item>
+        <item name="colorOnTertiary">@color/black</item>
+        
+        <!-- Surface colors for dark theme -->
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorOnBackground">@color/white</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/loveos_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
